@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>{{CLIENT_NAME}} — Fumigación profesional en {{CITY}}, {{STATE}}</title>
+<meta name="description" content="{{CLIENT_NAME}}: control de plagas certificado en {{CITY}}. Cucarachas, ratas, termitas y más. Atención el mismo día. Cotización gratis por WhatsApp.">
+<meta name="theme-color" content="{{PRIMARY_COLOR}}">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{CLIENT_NAME}} — Fumigación en {{CITY}}">
+<meta property="og:description" content="Control de plagas certificado. Cotización gratis por WhatsApp.">
+<meta property="og:locale" content="es_MX">
+
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: { brand: "{{PRIMARY_COLOR}}", accent: "{{ACCENT_COLOR}}" },
+        fontFamily: { sans: ['Inter','ui-sans-serif','system-ui','sans-serif'] }
+      }
+    }
+  }
+</script>
+<link rel="stylesheet" href="/styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "{{CLIENT_NAME}}",
+  "image": "{{LOGO_PATH}}",
+  "telephone": "+{{PHONE_E164}}",
+  "email": "{{EMAIL}}",
+  "address": { "@type": "PostalAddress", "streetAddress": "{{ADDRESS}}", "addressLocality": "{{CITY}}", "addressRegion": "{{STATE}}", "addressCountry": "MX" },
+  "areaServed": "{{CITY}}",
+  "priceRange": "$$"
+}
+</script>
+</head>
+
+<body class="font-sans text-slate-800 antialiased bg-white">
+
+<!-- TOP BAR -->
+<header class="sticky top-0 z-40 backdrop-blur bg-white/90 border-b border-slate-100">
+  <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-2.5">
+      <div class="w-9 h-9 rounded-lg grid place-items-center text-white font-bold" style="background:{{PRIMARY_COLOR}}">
+        <span data-initials></span>
+      </div>
+      <span class="font-bold text-slate-900">{{CLIENT_NAME}}</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+      <a href="#servicios" class="hover:text-slate-900">Servicios</a>
+      <a href="#por-que" class="hover:text-slate-900">¿Por qué nosotros?</a>
+      <a href="#cobertura" class="hover:text-slate-900">Cobertura</a>
+      <a href="#contacto" class="hover:text-slate-900">Contacto</a>
+    </nav>
+    <a href="{{WHATSAPP_LINK}}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-white text-sm font-semibold px-4 py-2 rounded-lg shadow-sm hover:opacity-90 transition" style="background:{{PRIMARY_COLOR}}">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.9 11.9 0 0 0 12.06.06 12 12 0 0 0 1.6 17.94L0 24l6.2-1.62A12 12 0 0 0 24 12a11.9 11.9 0 0 0-3.5-8.5ZM12 22a10 10 0 0 1-5.1-1.4l-.36-.22-3.68.97.99-3.6-.24-.37A10 10 0 1 1 22 12a10 10 0 0 1-10 10Zm5.5-7.5c-.3-.16-1.78-.88-2.06-.97-.28-.1-.48-.16-.68.15-.2.3-.78.97-.96 1.17-.18.2-.36.22-.66.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.68-2.08-.18-.3-.02-.46.13-.61.13-.13.3-.36.45-.54.16-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.07-.15-.66-1.6-.9-2.2-.24-.58-.48-.5-.66-.5h-.56c-.2 0-.5.07-.77.37-.27.3-1.03 1-1.03 2.44s1.05 2.83 1.2 3.03c.16.2 2.07 3.17 5.03 4.32 2.96 1.15 2.96.77 3.5.72.53-.05 1.78-.72 2.04-1.42.25-.7.25-1.3.18-1.42-.08-.12-.27-.18-.57-.33Z"/></svg>
+      WhatsApp
+    </a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="relative overflow-hidden">
+  <div class="absolute inset-0 -z-10" style="background:radial-gradient(1100px 500px at 80% -10%, color-mix(in srgb, {{PRIMARY_COLOR}} 22%, transparent), transparent 60%), linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);"></div>
+  <div class="max-w-6xl mx-auto px-5 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <span class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider px-3 py-1.5 rounded-full" style="color:{{PRIMARY_COLOR}}; background: color-mix(in srgb, {{PRIMARY_COLOR}} 12%, white);">
+        <span class="w-1.5 h-1.5 rounded-full" style="background:{{PRIMARY_COLOR}}"></span> Atención el mismo día
+      </span>
+      <h1 class="mt-5 text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight text-slate-900">{{HERO_HEADLINE}}</h1>
+      <p class="mt-5 text-lg text-slate-600 max-w-xl">{{HERO_SUBHEADLINE}}</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="{{WHATSAPP_LINK}}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-3 rounded-lg text-white font-semibold shadow-sm hover:opacity-90 transition" style="background:{{PRIMARY_COLOR}}">
+          Cotizá gratis por WhatsApp →
+        </a>
+        <a href="tel:+{{PHONE_E164}}" class="inline-flex items-center gap-2 px-5 py-3 rounded-lg font-semibold border border-slate-300 text-slate-800 hover:bg-slate-50 transition">
+          {{PHONE_DISPLAY}}
+        </a>
+      </div>
+      <div class="mt-7 flex flex-wrap gap-x-6 gap-y-2 text-sm text-slate-500">
+        <span class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full" style="background:{{ACCENT_COLOR}}"></span> Productos certificados</span>
+        <span class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full" style="background:{{ACCENT_COLOR}}"></span> Garantía escrita</span>
+        <span class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full" style="background:{{ACCENT_COLOR}}"></span> Sin químicos agresivos</span>
+      </div>
+    </div>
+    <div class="relative">
+      <div class="aspect-[5/4] rounded-2xl shadow-xl ring-1 ring-slate-900/5 overflow-hidden" style="background:linear-gradient(135deg, color-mix(in srgb, {{PRIMARY_COLOR}} 90%, black) 0%, {{PRIMARY_COLOR}} 50%, {{ACCENT_COLOR}} 100%);">
+        <svg viewBox="0 0 400 320" class="w-full h-full opacity-90">
+          <defs>
+            <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="white" opacity=".18"/></pattern>
+          </defs>
+          <rect width="400" height="320" fill="url(#dots)"/>
+          <g fill="white" opacity=".95">
+            <circle cx="305" cy="80" r="34"/>
+            <path d="M260 230 Q200 170 140 230 T20 230 V320 H400 V230 Z" opacity=".55"/>
+          </g>
+          <g stroke="white" stroke-width="2" fill="none" opacity=".85">
+            <path d="M100 120 q40 -30 80 0 t80 0"/>
+          </g>
+        </svg>
+      </div>
+      <div class="absolute -bottom-4 -left-4 bg-white rounded-xl shadow-lg px-4 py-3 flex items-center gap-3 ring-1 ring-slate-900/5">
+        <div class="flex -space-x-2">
+          <div class="w-8 h-8 rounded-full ring-2 ring-white" style="background:{{PRIMARY_COLOR}}"></div>
+          <div class="w-8 h-8 rounded-full bg-amber-400 ring-2 ring-white"></div>
+          <div class="w-8 h-8 rounded-full bg-sky-500 ring-2 ring-white"></div>
+        </div>
+        <div class="text-xs">
+          <div class="font-semibold text-slate-900">+500 servicios</div>
+          <div class="text-slate-500">en {{CITY}} y zona</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section id="servicios" class="py-20 md:py-24 bg-slate-50/60">
+  <div class="max-w-6xl mx-auto px-5">
+    <div class="max-w-2xl">
+      <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Servicios</h2>
+      <p class="mt-3 text-slate-600">Soluciones profesionales para hogares, comercios y industrias. Cada visita incluye diagnóstico y reporte por escrito.</p>
+    </div>
+    <div id="services-grid" class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+  </div>
+</section>
+
+<!-- POR QUE -->
+<section id="por-que" class="py-20 md:py-24">
+  <div class="max-w-6xl mx-auto px-5 grid md:grid-cols-[1fr,1.4fr] gap-12 items-start">
+    <div>
+      <h2 class="text-3xl md:text-4xl font-bold text-slate-900">¿Por qué elegirnos?</h2>
+      <p class="mt-3 text-slate-600">No solo aplicamos producto. Hacemos un plan de control con tu agenda y tu presupuesto.</p>
+    </div>
+    <div class="grid sm:grid-cols-2 gap-6">
+      <article class="p-6 rounded-xl border border-slate-200 hover:shadow-md transition">
+        <div class="w-11 h-11 rounded-lg grid place-items-center mb-4" style="background: color-mix(in srgb, {{PRIMARY_COLOR}} 14%, white); color: {{PRIMARY_COLOR}};">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3 class="font-semibold text-slate-900">Productos certificados</h3>
+        <p class="mt-1.5 text-sm text-slate-600 leading-relaxed">Solo usamos químicos registrados ante COFEPRIS, seguros para mascotas y niños.</p>
+      </article>
+      <article class="p-6 rounded-xl border border-slate-200 hover:shadow-md transition">
+        <div class="w-11 h-11 rounded-lg grid place-items-center mb-4" style="background: color-mix(in srgb, {{PRIMARY_COLOR}} 14%, white); color: {{PRIMARY_COLOR}};">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+        </div>
+        <h3 class="font-semibold text-slate-900">Atención el mismo día</h3>
+        <p class="mt-1.5 text-sm text-slate-600 leading-relaxed">Si nos contactás antes de las 14:00 hs, podemos visitar el mismo día sin recargo.</p>
+      </article>
+      <article class="p-6 rounded-xl border border-slate-200 hover:shadow-md transition">
+        <div class="w-11 h-11 rounded-lg grid place-items-center mb-4" style="background: color-mix(in srgb, {{PRIMARY_COLOR}} 14%, white); color: {{PRIMARY_COLOR}};">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+        </div>
+        <h3 class="font-semibold text-slate-900">Garantía escrita</h3>
+        <p class="mt-1.5 text-sm text-slate-600 leading-relaxed">Si la plaga vuelve dentro del período acordado, repetimos el servicio sin costo.</p>
+      </article>
+      <article class="p-6 rounded-xl border border-slate-200 hover:shadow-md transition">
+        <div class="w-11 h-11 rounded-lg grid place-items-center mb-4" style="background: color-mix(in srgb, {{PRIMARY_COLOR}} 14%, white); color: {{PRIMARY_COLOR}};">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a2 2 0 0 1-2 2h-4v-7H10v7H6a2 2 0 0 1-2-2v-9z"/></svg>
+        </div>
+        <h3 class="font-semibold text-slate-900">Operamos desde {{YEAR_FOUNDED}}</h3>
+        <p class="mt-1.5 text-sm text-slate-600 leading-relaxed">Cientos de hogares y comercios atendidos en {{CITY}}. Reputación que se ve.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- COBERTURA -->
+<section id="cobertura" class="py-20 md:py-24 bg-slate-50/60">
+  <div class="max-w-6xl mx-auto px-5">
+    <div class="max-w-2xl">
+      <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Zonas de cobertura</h2>
+      <p class="mt-3 text-slate-600">Atendemos toda el área metropolitana de {{CITY}}. Si tu colonia no aparece, escribinos: probablemente vamos igual.</p>
+    </div>
+    <div id="coverage-chips" class="mt-10 flex flex-wrap gap-3"></div>
+  </div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section id="testimonios" class="py-20 md:py-24">
+  <div class="max-w-6xl mx-auto px-5">
+    <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Lo que dicen nuestros clientes</h2>
+    <div id="testimonials-grid" class="mt-10 grid md:grid-cols-3 gap-6"></div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="py-20 md:py-24 bg-slate-900 text-white">
+  <div class="max-w-6xl mx-auto px-5 grid md:grid-cols-2 gap-12">
+    <div>
+      <h2 class="text-3xl md:text-4xl font-bold">Pedí tu cotización</h2>
+      <p class="mt-3 text-slate-300 max-w-md">Contanos qué plaga estás teniendo y en qué zona. Te respondemos en menos de 30 minutos en horario hábil.</p>
+      <ul class="mt-8 space-y-3 text-sm">
+        <li class="flex items-center gap-3"><span class="w-8 h-8 grid place-items-center rounded-lg bg-white/10">📞</span> <a href="tel:+{{PHONE_E164}}" class="hover:underline">{{PHONE_DISPLAY}}</a></li>
+        <li class="flex items-center gap-3"><span class="w-8 h-8 grid place-items-center rounded-lg bg-white/10">✉️</span> <a href="mailto:{{EMAIL}}" class="hover:underline">{{EMAIL}}</a></li>
+        <li class="flex items-center gap-3"><span class="w-8 h-8 grid place-items-center rounded-lg bg-white/10">📍</span> <span>{{ADDRESS}}, {{CITY}}, {{STATE}}</span></li>
+      </ul>
+    </div>
+    <form id="contact-form" class="bg-white text-slate-800 rounded-2xl p-6 md:p-8 shadow-lg">
+      <div class="grid sm:grid-cols-2 gap-4">
+        <label class="block">
+          <span class="block text-sm font-medium mb-1.5">Nombre</span>
+          <input required name="nombre" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 focus:outline-none focus:ring-2" style="--tw-ring-color: {{PRIMARY_COLOR}};">
+        </label>
+        <label class="block">
+          <span class="block text-sm font-medium mb-1.5">Teléfono</span>
+          <input required name="tel" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 focus:outline-none focus:ring-2" style="--tw-ring-color: {{PRIMARY_COLOR}};">
+        </label>
+      </div>
+      <label class="block mt-4">
+        <span class="block text-sm font-medium mb-1.5">¿Qué plaga?</span>
+        <input name="plaga" placeholder="ej: cucarachas en cocina" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 focus:outline-none focus:ring-2" style="--tw-ring-color: {{PRIMARY_COLOR}};">
+      </label>
+      <label class="block mt-4">
+        <span class="block text-sm font-medium mb-1.5">Mensaje</span>
+        <textarea name="mensaje" rows="4" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 focus:outline-none focus:ring-2" style="--tw-ring-color: {{PRIMARY_COLOR}};"></textarea>
+      </label>
+      <button type="submit" class="mt-5 w-full py-3 rounded-lg font-semibold text-white hover:opacity-90 transition" style="background:{{PRIMARY_COLOR}}">
+        Enviar consulta
+      </button>
+      <p class="mt-3 text-xs text-slate-500 text-center">Al enviar abre tu cliente de correo. Para respuesta inmediata usá WhatsApp.</p>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-slate-950 text-slate-400 py-10">
+  <div class="max-w-6xl mx-auto px-5 flex flex-col md:flex-row gap-4 items-start md:items-center justify-between">
+    <div>
+      <div class="text-white font-bold">{{CLIENT_NAME}}</div>
+      <div class="text-sm mt-1">© <span id="year"></span> · {{CITY}}, {{STATE}} · <span data-license-hide-if-empty>{{LICENSE_NUMBER}}</span></div>
+    </div>
+    <div class="text-sm">Sitio creado por <a href="#" class="text-white hover:underline">Angel Design Studio</a></div>
+  </div>
+</footer>
+
+<!-- BOTÓN FLOTANTE WHATSAPP -->
+<a href="{{WHATSAPP_LINK}}" target="_blank" rel="noopener" aria-label="WhatsApp" class="fixed bottom-5 right-5 z-50 w-14 h-14 grid place-items-center rounded-full shadow-2xl text-white hover:scale-105 transition" style="background:#25D366">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.9 11.9 0 0 0 12.06.06 12 12 0 0 0 1.6 17.94L0 24l6.2-1.62A12 12 0 0 0 24 12a11.9 11.9 0 0 0-3.5-8.5Z"/></svg>
+</a>
+
+<script id="services-data" type="application/json">{{SERVICES_JSON}}</script>
+<script id="testimonials-data" type="application/json">{{TESTIMONIALS_JSON}}</script>
+<script id="coverage-data" type="application/json">{{COVERAGE_AREAS_JSON}}</script>
+
+<script>
+  // iniciales para fallback de logo
+  const name = "{{CLIENT_NAME}}";
+  const initials = name.split(/\s+/).slice(0,2).map(w => w[0]).join("").toUpperCase();
+  document.querySelectorAll("[data-initials]").forEach(el => el.textContent = initials);
+
+  // año footer
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  // license: hide if vacío
+  document.querySelectorAll("[data-license-hide-if-empty]").forEach(el => {
+    if (!el.textContent.trim()) el.style.display = "none";
+  });
+
+  // SERVICIOS
+  try {
+    const services = JSON.parse(document.getElementById("services-data").textContent);
+    const grid = document.getElementById("services-grid");
+    const icons = {
+      bug:        '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2l1.5 1.5M16 2l-1.5 1.5"/><path d="M12 20v-9"/><path d="M5 8h14"/><path d="M5 13a7 7 0 0 0 14 0V8a7 7 0 0 0-14 0z"/><path d="M3 12h2M3 16h3M19 12h2M18 16h3"/></svg>',
+      rat:        '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="12" r="5"/><circle cx="14" cy="10" r="1"/><path d="M12 12c-6 0-9 4-9 9h9"/><path d="M22 12c0-4 -3-6 -5-6"/></svg>',
+      spray:      '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="9" width="8" height="13" rx="2"/><path d="M9 9V6h6v3"/><path d="M19 4h2M19 7h3M20 10h2"/></svg>',
+      termite:    '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v4H4z"/><path d="M6 8v12M10 8v12M14 8v12M18 8v12"/></svg>',
+      shield:     '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>',
+      home:       '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a2 2 0 0 1-2 2h-4v-7H10v7H6a2 2 0 0 1-2-2v-9z"/></svg>',
+      building:   '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01"/></svg>',
+      default:    '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg>'
+    };
+    grid.innerHTML = services.map(s => `
+      <article class="bg-white rounded-xl p-6 border border-slate-200 hover:border-transparent hover:shadow-xl transition group">
+        <div class="w-11 h-11 rounded-lg grid place-items-center mb-4 transition" style="background: color-mix(in srgb, {{PRIMARY_COLOR}} 14%, white); color: {{PRIMARY_COLOR}};">
+          ${icons[s.icon] || icons.default}
+        </div>
+        <h3 class="font-semibold text-slate-900">${s.name}</h3>
+        <p class="mt-1.5 text-sm text-slate-600 leading-relaxed">${s.description || ""}</p>
+      </article>
+    `).join("");
+  } catch(e) { console.warn("services parse", e); }
+
+  // TESTIMONIOS
+  try {
+    const ts = JSON.parse(document.getElementById("testimonials-data").textContent);
+    const grid = document.getElementById("testimonials-grid");
+    if (ts.length === 0) { document.getElementById("testimonios").style.display = "none"; }
+    else grid.innerHTML = ts.map(t => `
+      <article class="bg-slate-50 rounded-xl p-6 border border-slate-100">
+        <div class="flex gap-0.5 mb-3">
+          ${"★".repeat(t.stars || 5)}<span class="sr-only">${t.stars||5}/5</span>
+        </div>
+        <p class="text-slate-700 leading-relaxed">"${t.text}"</p>
+        <div class="mt-4 text-sm font-semibold text-slate-900">${t.name}</div>
+      </article>
+    `).join("").replaceAll("★","<span style='color:#f59e0b'>★</span>");
+  } catch(e) { console.warn("testimonials parse", e); }
+
+  // COVERAGE
+  try {
+    const areas = JSON.parse(document.getElementById("coverage-data").textContent);
+    const wrap = document.getElementById("coverage-chips");
+    wrap.innerHTML = areas.map(a => `
+      <span class="px-4 py-2 rounded-full text-sm font-medium bg-white border border-slate-200 hover:border-current cursor-default" style="color:{{PRIMARY_COLOR}}">${a}</span>
+    `).join("");
+  } catch(e) { console.warn("coverage parse", e); }
+
+  // FORM → mailto fallback
+  document.getElementById("contact-form").addEventListener("submit", e => {
+    e.preventDefault();
+    const f = e.target;
+    const body = `Nombre: ${f.nombre.value}%0ATeléfono: ${f.tel.value}%0APlaga: ${f.plaga.value}%0AMensaje: ${f.mensaje.value}`;
+    location.href = `mailto:{{EMAIL}}?subject=Consulta desde el sitio&body=${body}`;
+  });
+</script>
+
+</body>
+</html>

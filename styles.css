@@ -1,0 +1,26 @@
+:root {
+  --brand: {{PRIMARY_COLOR}};
+  --accent: {{ACCENT_COLOR}};
+}
+
+html { scroll-behavior: smooth; }
+
+::selection { background: color-mix(in srgb, var(--brand) 30%, transparent); color: #0f172a; }
+
+/* mejora de tipografía con Inter */
+body { font-feature-settings: "cv11","ss01","ss03"; -webkit-font-smoothing: antialiased; }
+
+/* link focus accesible */
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+/* tarjetas hover sutil */
+article { transform: translateZ(0); }
+article:hover { transform: translateY(-2px); transition: transform .25s ease; }
+
+/* reduce motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}

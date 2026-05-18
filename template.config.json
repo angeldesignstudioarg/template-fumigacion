@@ -1,0 +1,30 @@
+{
+  "name": "template-fumigacion",
+  "niche": "fumigacion",
+  "version": "1.0.0",
+  "description": "Template parametrizable para fumigadoras y control de plagas (MX). Single-page responsivo, Tailwind CDN.",
+  "variables": [
+    { "key": "CLIENT_NAME",        "type": "string",      "required": true,  "default": null,        "example": "Fumigadora Aguilar" },
+    { "key": "CLIENT_SLUG",        "type": "string",      "required": true,  "default": null,        "example": "aguilar-fumigaciones", "auto_from": "CLIENT_NAME" },
+    { "key": "PHONE_E164",         "type": "string",      "required": true,  "default": null,        "example": "528112345678", "format": "MX_E164" },
+    { "key": "PHONE_DISPLAY",      "type": "string",      "required": false, "default": null,        "example": "81 1234 5678", "auto_from": "PHONE_E164" },
+    { "key": "WHATSAPP_LINK",      "type": "string",      "required": false, "default": null,        "example": "https://wa.me/528112345678?text=Hola", "auto_from": "PHONE_E164" },
+    { "key": "CITY",               "type": "string",      "required": true,  "default": null,        "example": "Monterrey" },
+    { "key": "STATE",              "type": "string",      "required": true,  "default": null,        "example": "Nuevo León" },
+    { "key": "ADDRESS",            "type": "string",      "required": false, "default": "",          "example": "Av. Constitución 123" },
+    { "key": "EMAIL",              "type": "string",      "required": false, "default": "",          "example": "contacto@aguilar.mx" },
+    { "key": "PRIMARY_COLOR",      "type": "color",       "required": false, "default": "#15803d",   "example": "#15803d" },
+    { "key": "ACCENT_COLOR",       "type": "color",       "required": false, "default": "#84cc16",   "example": "#84cc16" },
+    { "key": "LOGO_PATH",          "type": "string|null", "required": false, "default": null,        "example": "/assets/logo.png" },
+    { "key": "HERO_HEADLINE",      "type": "string",      "required": true,  "default": null,        "example": "Tu hogar libre de plagas en 24 hs" },
+    { "key": "HERO_SUBHEADLINE",   "type": "string",      "required": false, "default": "Servicio profesional certificado en {{CITY}}", "example": "Servicio profesional certificado" },
+    { "key": "SERVICES_JSON",      "type": "json_array",  "required": true,  "default": null,        "schema": { "name": "string", "icon": "string", "description": "string" } },
+    { "key": "TESTIMONIALS_JSON",  "type": "json_array",  "required": false, "default": "[]",        "schema": { "name": "string", "stars": "int(1-5)", "text": "string" } },
+    { "key": "COVERAGE_AREAS_JSON","type": "json_array",  "required": true,  "default": null,        "schema": "string[]" },
+    { "key": "YEAR_FOUNDED",       "type": "string",      "required": false, "default": "",          "example": "2015" },
+    { "key": "LICENSE_NUMBER",     "type": "string",      "required": false, "default": "",          "example": "COFEPRIS XXX-2024" }
+  ],
+  "files_to_template": [".html", ".css", ".js", ".json", ".md", ".toml", ".svg", ".webmanifest"],
+  "icon_set": "lucide",
+  "icon_options": ["bug", "rat", "shield", "spray-can", "leaf", "home", "building-2", "warehouse", "bug-off"]
+}
